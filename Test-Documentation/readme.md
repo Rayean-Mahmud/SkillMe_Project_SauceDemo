@@ -1,36 +1,34 @@
-
 ## Test Documentation
 
 | File | Description |
 |---|---|
-| `SauceDemo_Test-Plan_Test-Cases_Execution_Bug_Report_and_Summary.xlsx` | Complete Excel workbook containing the test plan, 24 test cases, test execution results, Week 1 bug reports, and summary. |
-| `SauceDemo_Test_Results_and_Coverage_Report.pdf` | PDF report summarizing testing results, execution coverage, pass/fail statistics, identified defects, and overall testing analysis. |
-| `Week_2_Bug_Reports_and_Regression_Tracking.xlsx` | Week 2 workbook containing five detailed bug reports, bug tracking records, severity and priority justifications, minimized reproduction steps, a regression checklist, and regression execution records. |
+| `SauceDemo_Test-Plan_Test-Cases_Execution_Bug_Report_and_Summary.xlsx` | Complete Week 1 Excel workbook containing the test plan, 24 test cases, test execution results, bug reports, and testing summary. |
+| `SauceDemo_Test_Results_and_Coverage_Report.pdf` | PDF report summarizing test execution results, coverage, pass/fail statistics, identified defects, and overall testing analysis. |
+| `Week_2_Bug_Reports_and_Regression_Tracking.xlsx` | Week 2 Excel workbook containing six detailed bug reports, bug tracking records, severity and priority justifications, minimized reproduction steps, a regression checklist, regression execution records, and supporting evidence references. |
 
+### Week 1 – Test Documentation
 
-### Week 1 – Test documentation
-
-In the Test-Documentation directory the Excel workbook has five sheets:
-
-| Sheet | Contents |
-|---|---|
-| **Test Plan** | Scope, out-of-scope items, environment, test accounts, entry/exit criteria, priority and pass/fail definitions |
-| **Test Cases** | 24 cases with preconditions, steps, test data, expected result and priority |
-| **Test Execution** | Actual result and Pass/Fail status for every case |
-| **Bug Reports** | Detailed reports for each confirmed failure |
-| **Summary** | Totals, pass rate and risk assessment |
-
-### Week 2 – Bug reports and regression tracking
-
-`Week_2_Bug_Reports_and_Regression_Tracking.xlsx` has seven sheets:
+The `SauceDemo_Test-Plan_Test-Cases_Execution_Bug_Report_and_Summary.xlsx` workbook contains five worksheets:
 
 | Sheet | Contents |
 |---|---|
-| **Bug Reports** | Full reports for BUG-001 to BUG-006: environment, preconditions, numbered repro steps, expected and actual results, severity and priority each with a justification, evidence file, verification and status |
-| **Bug Tracker** | One-row-per-bug tracker with severity, priority, evidence, verification, status (New / In Progress / Fixed / Won't Fix), owner and notes |
-| **Minimal Repro** | The three highest-priority bugs reduced to the fewest steps that still reproduce the issue |
-| **Regression Checklist** | 10 short checks covering the core flow and every reported bug, with estimated time |
-| **Regression Execution** | Results of each regression run, with date, result, notes and tester |
-| **Evidence Index** | Evidence filename, description and status for every bug |
-| **Read Me** | Short guide to the workbook |
+| **Test Plan** | Testing scope, out-of-scope items, test environment, test accounts, entry and exit criteria, priority definitions, and pass/fail criteria. |
+| **Test Cases** | 24 test cases with preconditions, execution steps, test data, expected results, and priorities. |
+| **Test Execution** | Actual execution results and Pass/Fail status for all 24 test cases. |
+| **Bug Reports** | Detailed documentation of confirmed defects identified during testing. |
+| **Summary** | Test execution statistics, pass rate, defect overview, and overall risk assessment. |
+
+### Week 2 – Bug Reports and Regression Tracking
+
+The `Week_2_Bug_Reports_and_Regression_Tracking.xlsx` workbook contains seven worksheets:
+
+| Sheet | Contents |
+|---|---|
+| **Bug Reports** | Six detailed bug reports (BUG-001 to BUG-006), including environment, preconditions, numbered reproduction steps, expected and actual results, severity and priority with justifications, evidence references, verification details, and status. |
+| **Bug Tracker** | Centralized, one-row-per-bug tracking with severity, priority, evidence, verification, status (New / In Progress / Fixed / Won't Fix), owner, and notes. |
+| **Minimal Repro** | Simplified reproduction steps for the three highest-priority bugs, reduced to the minimum steps necessary to reproduce each issue. |
+| **Regression Checklist** | 10 concise regression checks covering the core application workflow and previously reported defects, with estimated execution times. |
+| **Regression Execution** | Regression test execution records, including execution date, results, notes, and tester information. |
+| **Evidence Index** | Organized evidence references, including filenames, descriptions, and status for each reported bug. |
+| **Read Me** | Workbook usage instructions and a brief explanation of its structure and contents. |
 
